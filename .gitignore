@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+venv/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+llava_output.txt
+paddle_output*.txt
+download_progress.txt
+ocr_engine_ref.py
+regex_extractor_ref.py
+image_processor_ref.py
+paddle_requirements.txt
